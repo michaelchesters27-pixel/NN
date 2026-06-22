@@ -1,0 +1,7 @@
+{
+  "name": "gold-intelligence-centre-v1",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Separate XAU/USD Gold Intelligence Centre reading xau_intelligence_* Supabase tables.",
+  "dependencies": {}
+}
